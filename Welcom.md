@@ -1,4 +1,3 @@
-#Welcome#
 
 Welcome to the ESP-Testbed Wiki!
 
